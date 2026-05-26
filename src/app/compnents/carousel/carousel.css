@@ -1,0 +1,118 @@
+/* carousel.component.css */
+
+#carouselExampleIndicators {
+    width: 100%;
+    max-width: 1400px;
+    margin: 30px auto;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+    position: relative;
+}
+
+/* Images */
+#carouselExampleIndicators .carousel-item img {
+    height: 650px;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+    filter: brightness(85%);
+}
+
+/* Zoom effect on active slide */
+#carouselExampleIndicators .carousel-item.active img {
+    transform: scale(1.03);
+}
+
+/* Dark overlay */
+#carouselExampleIndicators::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.15)
+    );
+    z-index: 1;
+}
+
+/* Indicators */
+.carousel-indicators {
+    z-index: 3;
+}
+
+.carousel-indicators button {
+    width: 14px !important;
+    height: 14px !important;
+    border-radius: 50%;
+    background-color: #ffffff !important;
+    opacity: 0.5;
+    margin: 0 6px;
+    transition: all 0.3s ease;
+}
+
+.carousel-indicators .active {
+    opacity: 1;
+    transform: scale(1.3);
+    background-color: #00d4ff !important;
+}
+
+/* Navigation buttons */
+.carousel-control-prev,
+.carousel-control-next {
+    width: 8%;
+    z-index: 3;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 50%;
+    padding: 25px;
+    transition: 0.3s ease;
+}
+
+.carousel-control-prev-icon:hover,
+.carousel-control-next-icon:hover {
+    background-color: #00d4ff;
+    transform: scale(1.1);
+}
+
+/* Smooth sliding */
+.carousel-item {
+    transition: transform 1s ease-in-out;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    #carouselExampleIndicators .carousel-item img {
+        height: 450px;
+    }
+}
+
+@media (max-width: 768px) {
+    #carouselExampleIndicators {
+        border-radius: 15px;
+        margin: 15px;
+    }
+
+    #carouselExampleIndicators .carousel-item img {
+        height: 300px;
+    }
+
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    #carouselExampleIndicators .carousel-item img {
+        height: 220px;
+    }
+
+    .carousel-indicators button {
+        width: 10px !important;
+        height: 10px !important;
+    }
+}

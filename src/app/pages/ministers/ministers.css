@@ -1,0 +1,53 @@
+.container {
+    max-width: 1300px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+/* Row spacing */
+.row {
+    row-gap: 30px;
+}
+
+/* Column styling */
+.col-4 {
+    display: flex;
+    justify-content: center;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .col-4 {
+        width: 50%;
+    }
+}
+
+@media (max-width: 768px) {
+    .col-4 {
+        width: 100%;
+    }
+}
+
+/* Empty Message */
+li {
+    list-style: none;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #64748b;
+    margin-top: 30px;
+}
+
+/* Optional background */
+.container {
+    background: linear-gradient(to bottom right, #f8fafc, #e2e8f0);
+    border-radius: 20px;
+}
+
+/* Smooth animation */
+.col-4 {
+    transition: transform 0.3s ease;
+}
+
+.col-4:hover {
+    transform: translateY(-8px);
+}

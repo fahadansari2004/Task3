@@ -1,0 +1,109 @@
+/* ===== ABOUT PAGE PROFESSIONAL STYLING (NEW COLORS) ===== */
+
+/* Body */
+body{
+    background: linear-gradient(to right, #eef2ff, #dbeafe);
+    font-family: Arial, sans-serif;
+    color: #1e1b4b;
+    margin: 0;
+    padding: 0;
+}
+
+/* Main container */
+.container{
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+/* Heading */
+h1{
+    color: #312e81;
+    font-size: 2.8rem;
+    font-weight: bold;
+}
+
+.text-muted{
+    color: #6366f1 !important;
+    font-size: 1.1rem;
+}
+
+/* Cards */
+.card{
+    background: white;
+    border: none;
+    border-radius: 18px;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(79,70,229,0.2);
+}
+
+/* Image */
+.img-fluid{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.img-fluid:hover{
+    transform: scale(1.03);
+}
+
+/* Mission heading */
+h3{
+    color: #7c3aed;
+    font-weight: bold;
+}
+
+/* Paragraph */
+p{
+    color: #475569;
+    line-height: 1.7;
+    font-size: 1.05rem;
+}
+
+/* Feature heading */
+h2{
+    color: #312e81;
+    font-weight: bold;
+}
+
+/* Feature cards */
+.row .card{
+    border-top: 5px solid #7c3aed;
+    min-height: 220px;
+    padding: 25px;
+}
+
+.row .card:hover{
+    border-top: 5px solid #2563eb;
+}
+
+/* Feature titles */
+h4{
+    color: #4338ca;
+    font-weight: bold;
+}
+
+/* Mobile */
+@media(max-width:768px){
+    h1{
+        font-size: 2rem;
+    }
+
+    .img-fluid{
+        height: 250px;
+        margin-bottom: 20px;
+    }
+
+    .col{
+        margin-bottom: 20px;
+    }
+}
